@@ -42,7 +42,8 @@ Write-Header 'ÍNDICE'
     '3. Cópia de Templates',
     '4. Compressão de Arquivos',
     '5. Execução de Scripts Analíticos',
-    '6. Utilitários Diversos'
+    '6. Utilitários Diversos',
+    '7. Geração de Inventário'
 ) | ForEach-Object { Write-Host $_ }
 
 <# ========== 1. Instalação de Ferramentas ========== #>
@@ -121,6 +122,14 @@ $verifyTrees = {
 Run-IfExecute $lsTemplates 'Listar arquivos em exports/trees/templates'
 Run-IfExecute $pyVersion 'Mostrar versão do Python'
 Run-IfExecute $verifyTrees 'Executar verificação de árvores (gera e compara com templates) (opcional com -IncludeVerify)'
+
+<# ========== 7. Geração de Inventário ========== #>
+Write-Header '7. Geração de Inventário'
+$generateInventory = { 
+    Write-Host "Gerando inventário de código..."
+    & .\scripts\gerar-inventario.ps1
+}
+Run-IfExecute $generateInventory 'Gerar lista-codigo-manual.txt com inventário de arquivos'
 
 Write-Host "\nModo atual: $Action"
 Write-Host "Terminado. Use -Action Execute para executar as ações." -ForegroundColor Cyan

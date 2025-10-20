@@ -171,3 +171,28 @@ Isso mostrará:
 - Resultado da verificação de templates
 
 Mantenha esta documentação atualizada conforme novas ações forem adicionadas ao script consolidado.
+
+### 📋 Geração de Inventário
+
+O script inclui uma função para gerar um inventário dos arquivos de código do projeto:
+
+```powershell
+# Gerar inventário com modo Execute
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\scripts\sigep-comandos.ps1 -Action Execute
+```
+
+O inventário é gerado em `scripts/lista-codigo-manual.txt` e contém:
+- Arquivos organizados por categoria (Backend, Frontend, Scripts, etc.)
+- Tamanho de cada arquivo
+- Exclusão automática de arquivos gerados/temporários
+
+Recomendações de uso:
+- Gere o inventário após adicionar novos arquivos importantes
+- Use para documentar a estrutura do projeto
+- Verifique antes de releases para garantir rastreabilidade
+
+O inventário exclui automaticamente:
+- Arquivos em `node_modules`, `__pycache__`
+- Arquivos temporários e gerados
+- Arquivos de IDE (`.vs`, `.vscode`)
+- Arquivos de controle (`.git`)
