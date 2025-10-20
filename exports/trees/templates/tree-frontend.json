@@ -1,0 +1,296 @@
+[
+  {
+    "type": "F",
+    "relativePath": "package.json",
+    "depth": 1,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "public",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "public\\icons",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "public\\index.html",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "public\\manifest.json",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\api",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\api\\auth.api.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\api\\http.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\api\\movimentos.api.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\api\\reclusos.api.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\App.tsx",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\assets",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\assets\\styles",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\assets\\styles\\globals.css",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\assets\\styles\\theme.css",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\components",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\components\\AlertPanel.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\components\\CardMetric.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\components\\Navbar.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\components\\Sidebar.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\hooks",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\hooks\\useAuth.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\hooks\\useMetrics.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\hooks\\useOfflineSync.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\main.tsx",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Dashboard",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Dashboard\\components",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\pages\\Dashboard\\Dashboard.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Login",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Movimentos",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Reclusos",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\pages\\Relatorios",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\store",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\store\\index.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\store\\movimentos.store.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\store\\reclusos.store.ts",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\tests",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\tests\\dashboard.test.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\tests\\login.test.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "vite.config.ts",
+    "depth": 1,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  }
+]

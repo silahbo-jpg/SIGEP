@@ -1,0 +1,296 @@
+[
+  {
+    "type": "F",
+    "relativePath": "package.json",
+    "depth": 1,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "README.md",
+    "depth": 1,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\app.js",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\config",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\config\\auth.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\config\\database.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\config\\env.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\controllers",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\controllers\\auditoria.controller.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\controllers\\movimentos.controller.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\controllers\\reclusos.controller.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\controllers\\relatorios.controller.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\controllers\\utilizadores.controller.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\middleware",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\middleware\\auth.middleware.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\middleware\\error.middleware.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\models",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\models\\auditoria.model.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\models\\movimento.model.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\models\\recluso.model.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\models\\relatorio.model.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\models\\utilizador.model.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\routes",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\routes\\auditoria.routes.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\routes\\movimentos.routes.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\routes\\reclusos.routes.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\routes\\relatorios.routes.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\routes\\utilizadores.routes.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\services",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\services\\auth.service.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\services\\email.service.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\services\\relatorios.service.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\services\\sync.service.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\tests",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\tests\\auth.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\tests\\movimentos.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\tests\\reclusos.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "src\\utils",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\utils\\crypto.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\utils\\logger.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "src\\utils\\validation.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  }
+]

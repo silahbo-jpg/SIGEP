@@ -1,0 +1,1325 @@
+[
+  {
+    "type": "F",
+    "relativePath": ".env.dev",
+    "depth": 1,
+    "size": 935,
+    "sha1": "a4108edacc2259803f0401459aba485bd9897a98"
+  },
+  {
+    "type": "D",
+    "relativePath": ".github",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": ".github\\workflows",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": ".github\\workflows\\ensure-tools.yml",
+    "depth": 3,
+    "size": 664,
+    "sha1": "3377aadc584f12aeb4ea3e80b6a22a8c1cbbc239"
+  },
+  {
+    "type": "F",
+    "relativePath": ".github\\workflows\\verify-trees.yml",
+    "depth": 3,
+    "size": 418,
+    "sha1": "1be0d8ed8c0203959295a5696f1dd8611e4ce1af"
+  },
+  {
+    "type": "D",
+    "relativePath": "analytics",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "analytics\\datasets",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "analytics\\exports",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "analytics\\scripts",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "analytics\\scripts\\reincidencia_predicao.ipynb",
+    "depth": 3,
+    "size": 119,
+    "sha1": "c17eac5073fb297c1f30f08204e8ecf83501b207"
+  },
+  {
+    "type": "F",
+    "relativePath": "analytics\\scripts\\relatorios_mensais.ipynb",
+    "depth": 3,
+    "size": 119,
+    "sha1": "c17eac5073fb297c1f30f08204e8ecf83501b207"
+  },
+  {
+    "type": "F",
+    "relativePath": "analytics\\scripts\\saturacao_prisional.ipynb",
+    "depth": 3,
+    "size": 119,
+    "sha1": "c17eac5073fb297c1f30f08204e8ecf83501b207"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\package.json",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\README.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\app.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\config",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\config\\auth.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\config\\database.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\config\\env.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\controllers",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\controllers\\auditoria.controller.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\controllers\\movimentos.controller.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\controllers\\reclusos.controller.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\controllers\\relatorios.controller.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\controllers\\utilizadores.controller.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\middleware",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\middleware\\auth.middleware.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\middleware\\error.middleware.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\models",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\models\\auditoria.model.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\models\\movimento.model.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\models\\recluso.model.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\models\\relatorio.model.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\models\\utilizador.model.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\routes",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\routes\\auditoria.routes.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\routes\\movimentos.routes.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\routes\\reclusos.routes.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\routes\\relatorios.routes.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\routes\\utilizadores.routes.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\services",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\services\\auth.service.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\services\\email.service.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\services\\relatorios.service.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\services\\sync.service.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\tests",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\tests\\auth.test.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\tests\\movimentos.test.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\tests\\reclusos.test.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "backend\\src\\utils",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\utils\\crypto.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\utils\\logger.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "backend\\src\\utils\\validation.js",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "database",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "database\\migrations",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\migrations\\001_create_reclusos.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\migrations\\002_create_movimentos.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\migrations\\003_create_auditoria.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\migrations\\004_create_usuarios.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "database\\scripts",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\scripts\\backup.sh",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\scripts\\restore.sh",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "database\\seeds",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\seeds\\seed_movimentos.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\seeds\\seed_reclusos.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "database\\seeds\\seed_users.sql",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "docs",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\00_README.md",
+    "depth": 2,
+    "size": 6197,
+    "sha1": "c33284b57410e68458ad772a712c65edae8e5570"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\01_Arquitetura_Tecnica.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\02_Modelo_de_Dados.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\03_Fluxos_Negocio.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\04_Seguranca_Politicas.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\05_Deploy_Infraestrutura.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\06_Guia_Operacional.md",
+    "depth": 2,
+    "size": 2623,
+    "sha1": "3a18c3fdadf006abfedc8ead930c95835ca65fca"
+  },
+  {
+    "type": "F",
+    "relativePath": "docs\\07_Planeamento_Fases.md",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "exports",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "exports\\trees",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "exports\\trees\\archives",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\archives\\trees.zip",
+    "depth": 4,
+    "size": 6419,
+    "sha1": "adf913ea53fca4f950ace7841e82ab7372cd12c4"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\README.md",
+    "depth": 3,
+    "size": 1604,
+    "sha1": "f686ab95701475ccfb771577084c7ddd55a30db8"
+  },
+  {
+    "type": "D",
+    "relativePath": "exports\\trees\\templates",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\templates\\tree-backend.json",
+    "depth": 4,
+    "size": 6765,
+    "sha1": "156f6770286a83aeecbbcfc73f04849fe44dc966"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\templates\\tree-frontend.json",
+    "depth": 4,
+    "size": 6273,
+    "sha1": "1ca1745b1dda287f086ac4bd3962eaadb716f272"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\templates\\tree-projecto.json",
+    "depth": 4,
+    "size": 30651,
+    "sha1": "84bd0e4e7fef9c6a26cfc39e418a6a18b6a09e26"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-backend.json",
+    "depth": 3,
+    "size": 6765,
+    "sha1": "156f6770286a83aeecbbcfc73f04849fe44dc966"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-backend.txt",
+    "depth": 3,
+    "size": 2277,
+    "sha1": "5ca6a3b8506870180d549c1f0f50a3c6a379ed2f"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-frontend.json",
+    "depth": 3,
+    "size": 6273,
+    "sha1": "1ca1745b1dda287f086ac4bd3962eaadb716f272"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-frontend.txt",
+    "depth": 3,
+    "size": 1849,
+    "sha1": "caeb4b7b4d27ca86b9fb6b7c4d15c222df783e0e"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-projecto.json",
+    "depth": 3,
+    "size": 30651,
+    "sha1": "84bd0e4e7fef9c6a26cfc39e418a6a18b6a09e26"
+  },
+  {
+    "type": "F",
+    "relativePath": "exports\\trees\\tree-projecto.txt",
+    "depth": 3,
+    "size": 9743,
+    "sha1": "401d3f716510e634f513d8741810300355fc0f53"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\package.json",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\public",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\public\\icons",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\public\\index.html",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\public\\manifest.json",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\api",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\api\\auth.api.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\api\\http.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\api\\movimentos.api.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\api\\reclusos.api.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\App.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\assets",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\assets\\styles",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\assets\\styles\\globals.css",
+    "depth": 5,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\assets\\styles\\theme.css",
+    "depth": 5,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\components",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\components\\AlertPanel.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\components\\CardMetric.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\components\\Navbar.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\components\\Sidebar.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\hooks",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\hooks\\useAuth.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\hooks\\useMetrics.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\hooks\\useOfflineSync.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\main.tsx",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Dashboard",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Dashboard\\components",
+    "depth": 5,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\pages\\Dashboard\\Dashboard.tsx",
+    "depth": 5,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Login",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Movimentos",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Reclusos",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\pages\\Relatorios",
+    "depth": 4,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\store",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\store\\index.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\store\\movimentos.store.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\store\\reclusos.store.ts",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "frontend\\src\\tests",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\tests\\dashboard.test.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\src\\tests\\login.test.tsx",
+    "depth": 4,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "frontend\\vite.config.ts",
+    "depth": 2,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "infra",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "infra\\ci_cd",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\ci_cd\\github-actions.yml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\ci_cd\\gitlab-ci.yml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "infra\\docker",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\docker-compose.yml",
+    "depth": 3,
+    "size": 1858,
+    "sha1": "fab6d0ec0c750e5b4afd25351a36e431ff1a4677"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\Dockerfile.backend",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\Dockerfile.couchdb",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\Dockerfile.frontend",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\Dockerfile.grafana",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\docker\\Dockerfile.metabase",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "infra\\k8s",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\k8s\\deployment.yaml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\k8s\\ingress.yaml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\k8s\\service.yaml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "infra\\monitoring",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "infra\\monitoring\\grafana_dashboards",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "infra\\monitoring\\prometheus.yml",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "modules",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "modules\\ps2exe",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "modules\\ps2exe\\1.0.17",
+    "depth": 3,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "modules\\ps2exe\\1.0.17\\ps2exe.ps1",
+    "depth": 4,
+    "size": 98854,
+    "sha1": "e66cf205463a5998ee88786b4f757f1c23c95b65"
+  },
+  {
+    "type": "F",
+    "relativePath": "modules\\ps2exe\\1.0.17\\ps2exe.psd1",
+    "depth": 4,
+    "size": 6572,
+    "sha1": "409ed249608eec0f9009f4746c6e904551ed7b66"
+  },
+  {
+    "type": "F",
+    "relativePath": "modules\\ps2exe\\1.0.17\\ps2exe.psm1",
+    "depth": 4,
+    "size": 663,
+    "sha1": "abde5a65ef182e19a10ca7e1c52d99135ead7347"
+  },
+  {
+    "type": "F",
+    "relativePath": "modules\\ps2exe\\1.0.17\\PSGetModuleInfo.xml",
+    "depth": 4,
+    "size": 11113,
+    "sha1": "16f33ed68369b32a67948369d74988da36752c5b"
+  },
+  {
+    "type": "F",
+    "relativePath": "modules\\ps2exe\\1.0.17\\Win-PS2EXE.exe",
+    "depth": 4,
+    "size": 31232,
+    "sha1": "032ebf36e0b57f0a622a6390b000d56e39c5c332"
+  },
+  {
+    "type": "D",
+    "relativePath": "scripts",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\archive-trees.ps1",
+    "depth": 2,
+    "size": 1575,
+    "sha1": "28be68b003ca262da46c463dc70af99efb2622b8"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\build-reset-postgres.ps1",
+    "depth": 2,
+    "size": 4296,
+    "sha1": "0df789e43e581bee0f490bb66cdc38b429845874"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\check-missing-deps.ps1",
+    "depth": 2,
+    "size": 767,
+    "sha1": "9e091e788bb963f74cc2494e8778732c3834079c"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\create-admin.js",
+    "depth": 2,
+    "size": 891,
+    "sha1": "90e78649b23a2800827a0d49178ecd0a7ad0c72e"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\dev-init.ps1",
+    "depth": 2,
+    "size": 2385,
+    "sha1": "917d4b47b89a78fe5e83b9fc385439c986212111"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\dev-init.sh",
+    "depth": 2,
+    "size": 824,
+    "sha1": "17e851d2118b2398ae13099c2f636a6669c825db"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\diagnostics.ps1",
+    "depth": 2,
+    "size": 880,
+    "sha1": "a9b83eacfae97b54b8d770fe340013286fe2f347"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\export-tree.ps1",
+    "depth": 2,
+    "size": 229,
+    "sha1": "8e8706879acf460b7930033fd4ea54a0aa4886d7"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\generate-trees.ps1",
+    "depth": 2,
+    "size": 5665,
+    "sha1": "2e51246c6f1a210979d3d69f506c67643a9c1ee3"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\reset-postgres-password.ps1",
+    "depth": 2,
+    "size": 1448,
+    "sha1": "9f5c2a65a8a707dae6bb4a16d3d09055f2d60cfc"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\run-tests.ps1",
+    "depth": 2,
+    "size": 604,
+    "sha1": "4bcb63dcaace3614528d4674a721a3ebe98bcc95"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\seed-admin.js",
+    "depth": 2,
+    "size": 1160,
+    "sha1": "b2d3ae72b482e3150380200c892e7b30b0439215"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\setup-db.ps1",
+    "depth": 2,
+    "size": 1123,
+    "sha1": "3e1a010e2b2e03e2e067ccc928250929c4b1a455"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\setup-env.ps1",
+    "depth": 2,
+    "size": 673,
+    "sha1": "d687109d63ae09a34e2260657a065f0590a76efc"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\sigep-comandos.ps1",
+    "depth": 2,
+    "size": 6428,
+    "sha1": "ba5aad58f704ad50df09e129c2e272c1cf4b1f91"
+  },
+  {
+    "type": "F",
+    "relativePath": "scripts\\verify-trees.ps1",
+    "depth": 2,
+    "size": 3926,
+    "sha1": "54a7f9dd0594a2903208646cfcc8fb82f0c3a2a3"
+  },
+  {
+    "type": "D",
+    "relativePath": "tests",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "D",
+    "relativePath": "tests\\e2e",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "tests\\e2e\\auth_flow.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "tests\\e2e\\offline_sync.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "tests\\e2e\\transferencia_fluxo.test.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "tests\\performance",
+    "depth": 2,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "tests\\performance\\load_test.k6.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "F",
+    "relativePath": "tests\\performance\\stress_test.k6.js",
+    "depth": 3,
+    "size": 0,
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "type": "D",
+    "relativePath": "tools",
+    "depth": 1,
+    "size": null,
+    "sha1": null
+  },
+  {
+    "type": "F",
+    "relativePath": "tools\\README.md",
+    "depth": 2,
+    "size": 1260,
+    "sha1": "5eb56c33dc12b0458cad0465b9b4c8b4c4355041"
+  },
+  {
+    "type": "F",
+    "relativePath": "tools\\ResetPostgres.exe",
+    "depth": 2,
+    "size": 34304,
+    "sha1": "e96ecbdfde9ad217247df2678b285e2e76ceaa94"
+  }
+]

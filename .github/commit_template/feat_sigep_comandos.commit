@@ -1,0 +1,18 @@
+feat(scripts): integrar script consolidado com verificação e documentação
+
+Adiciona scripts/sigep-comandos.ps1 que centraliza comandos comuns do SIGEP:
+- Índice navegável com 6 seções de comandos
+- Modos seguros: List, DryRun, Execute
+- Flags: -IncludeVerify e -RunPip
+- Verificações de segurança em cada etapa
+
+Alterações:
+- scripts/sigep-comandos.ps1 (novo)
+- docs/06_Guia_Operacional.md (adicionada seção)
+- exports/trees/templates/*.json (atualizados)
+- exports/trees/archives/trees.zip (atualizado)
+
+Verificação:
+✅ verify-trees.ps1 passou (todos templates OK)
+✅ tree-projecto.json inclui novo script
+✅ documentação atualizada com exemplos
